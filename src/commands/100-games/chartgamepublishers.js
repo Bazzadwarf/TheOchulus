@@ -10,7 +10,7 @@ module.exports = {
 	.setName('chartgamepublishers')
 	.setDescription('Generate a bar chart of the different publishers of the games you have beat')
     .addUserOption(option => option.setName('user').setDescription('The user to check'))
-    .addIntegerOption(option => option.setName('year').setDescription('The year to check').addChoices({ name: '2024', value: 2024 }, { name: '2025', value: 2025 }, { name: '2026', value: 2026 })),
+    .addIntegerOption(option => option.setName('year').setDescription('The year to check').addChoices({ name: '2024', value: 2024 }, { name: '2025', value: 2025 }, { name: '2026', value: 2026 }, { name: '2027', value: 2027 })),
 	async execute(interaction) {
 
         await interaction.deferReply();
